@@ -1,0 +1,1 @@
+ALTER TABLE public.body_compositions ADD COLUMN IF NOT EXISTS bmr numeric NULL;

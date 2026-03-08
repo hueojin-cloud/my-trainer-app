@@ -1,0 +1,1 @@
+ALTER TABLE public.user_badges ADD COLUMN IF NOT EXISTS custom_label text DEFAULT NULL;

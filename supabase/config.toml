@@ -1,0 +1,13 @@
+project_id = "msyttjtsusialkdyndgf"
+
+[functions.verify-admin-code]
+verify_jwt = false
+
+[functions.estimate-calories]
+verify_jwt = false
+
+[functions.generate-routine]
+verify_jwt = false
+
+[functions.recommend-meal]
+verify_jwt = false
